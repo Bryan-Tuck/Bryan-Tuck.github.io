@@ -11,19 +11,6 @@
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141416;
-    --panel: #1b1b1e;
-    --text: #ececee;
-    --muted: #a3a4aa;
-    --faint: #2c2c31;
-    --accent: #ff6b7f;
-    --gold: #f2c46b;
-    --gold-soft: #33280f;
-  }
-}
-
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
